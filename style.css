@@ -1,0 +1,21 @@
+h1 {
+    color: #0ee6c2;
+    font-size: 2.5em;
+    text-align: center;
+}   
+.navbar {
+    list-style: none;
+    display: flex;
+    justify-content:space-between; 
+    align-items: center;
+    gap: 40px; 
+    padding: 0;
+    margin: right;
+    background-color: #b4a0a0;
+}
+footer {
+    
+    color: #000000;
+    text-align: center;
+    padding: 20px;
+}
